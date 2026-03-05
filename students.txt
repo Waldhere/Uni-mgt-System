@@ -1,0 +1,21 @@
+StudentID,StudentName,StudentContact,StudentCourse
+S101,Emily Johnson,S101@gmail.com,CS101
+S102,Liam Wilson,S102@gmail.com,CS102
+S103,Ava Martinez,S103@gmail.com,CS103
+S104,Noah Taylor,S104@gmail.com,CS104
+S105,Sophia Brown,S105@gmail.com,CS105
+S106,Mason Anderson,S106@gmail.com,IT101
+S107,Isabella Thomas,S107@gmail.com,IT102
+S108,Logan Moore,S108@gmail.com,IT103
+S109,Mia White,S109@gmail.com,IT104
+S110,Lucas Garcia,S110@gmail.com,IT105
+S111,Charlotte Lee,S111@gmail.com,IT106
+S112,Oliver Thompson,S112@gmail.com,IT107
+S113,Amelia Robinson,S113@gmail.com,IM101
+S114,James Clark,S114@gmail.com,IM102
+S115,Harper Lewis,S115@gmail.com,CG101
+S116,Benjamin Walker,S116@gmail.com,SE101
+S117,Evelyn Hall,S117@gmail.com,CS101
+S118,Elijah Young,S118@gmail.com,CS102
+S119,Abigail King,S119@gmail.com,CS103
+S120,Henry Scott,S120@gmail.com,CS104

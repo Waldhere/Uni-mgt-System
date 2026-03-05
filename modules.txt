@@ -1,0 +1,21 @@
+CSS101,Introduction to Computer Science
+CSS102,Data Structures
+MTH101,Calculus I
+PHY101,Physics Fundamentals
+PDA101,Programming for Data Analysis
+SSM101,System Development Methods
+OOJ101,Object Oriented Development with Java
+INP101,Innovation Process
+MWT101,Mobile and Wireless Technology
+CCP101,Concurrent Programming
+HCI101,Human Computer Interaction
+WEA101,Web Applications
+RCT101,Research Methods for Computing and Technology
+SNA101,Systems and Network Administration
+DCI101,Data Center Infrastructure
+IBP101,Integrated Business Processes with SAP ERP Systems
+SSC101,System Software and Computing Concepts
+IDB101,Introduction to Databases
+ICS101,Integrated Computer Systems
+ISF101,Introduction to Security and Forensic Technologies
+IAI101,Introduction to Artificial Intelligence

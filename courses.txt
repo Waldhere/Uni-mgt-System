@@ -1,0 +1,17 @@
+CourseID,CourseName,CourseCredits
+IT101,Information Technology,3
+IT102,Information Technology (Information System Security),3
+IT103,Information Technology (Cloud Engineering),3
+IT104,Information Technology (Digital Transformation),3
+IT105,Information Technology (Financial Technology),3
+IT106,Information Technology (Business Information Systems),3
+IT107,Information Technology (Sustainable Computing),3
+CS101,Computer Science,3
+CS102,Computer Science (Data Analytics),3
+CS103,Computer Science (Digital Forensics),3
+CS104,Computer Science (Cyber Security),3
+CS105,Computer Science (Artificial Intelligence),3
+IM101,Interactive Media and Immersive Technology,3
+IM102,Interactive Media and Immersive Techbology (VR/AR),3
+CG101,Computer Games Development,3
+SE101,Software Engineering,3

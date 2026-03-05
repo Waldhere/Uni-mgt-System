@@ -1,0 +1,21 @@
+LecturerID,LecturerName,LecturerCourse,LecturerModules
+L101,Dr. Samuel Peterson,CS101,CSS101;CSS102;IAI101
+L102,Dr. Olivia Nguyen,CS102,CSS102;ISF101
+L103,Prof. Jackson Rivera,CS103,CSS103;IAI101
+L104,Dr. Lucas Carter,CS104,CSS104;ICS101
+L105,Prof. Natalie Harris,CS105,CSS105
+L106,Dr. Ethan Sanchez,IT101,CSS101
+L107,Dr. Ava Collins,IT102,PDA101;IAI101
+L108,Prof. William Reed,IT103,IAI101;WEA101
+L109,Dr. Chloe Morgan,IT104,MWT101;DCI101
+L110,Prof. Jack Hughes,IT105,WEA101
+L111,Dr. Grace Baker,IT106,DCI101
+L112,Dr. Alexander Brooks,IT107,RCT101
+L113,Prof. Lily Foster,IM101,SNA101
+L114,Dr. Michael Evans,IM102,CCP101;RCT101
+L115,Prof. Emily Flores,CG101,DCI101
+L116,Dr. Mason Bennett,SE101,SSM101;DCI101
+L117,Dr. Evelyn Bell,CS101,CSS101
+L118,Prof. Leo Coleman,CS102,ISF101
+L119,Dr. Hazel Ward,CS103,SNA101;IAI101
+L120,Prof. Benjamin Griffin,CS104,WEA101
